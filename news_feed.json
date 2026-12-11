@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:06:07.759663+00:00",
+  "generated_at": "2026-12-11T18:37:04.833153+00:00",
   "article_count": 200,
   "source_health": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "url": "https://www.moneycontrol.com/rss/MCtopnews.xml",
-      "status": "ok",
-      "article_count": 18
+      "status": "error",
+      "article_count": 0
     }
   ],
   "articles": [
