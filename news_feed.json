@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:04:21.434217+00:00",
+  "generated_at": "2026-12-14T23:32:19.911738+00:00",
   "article_count": 200,
   "source_health": [
     {
@@ -19,8 +19,8 @@
     },
     {
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
-      "status": "error",
-      "article_count": 0
+      "status": "ok",
+      "article_count": 30
     },
     {
       "url": "https://www.investing.com/rss/news.rss",
