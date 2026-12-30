@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:32:31.210167+00:00",
+  "generated_at": "2026-12-30T06:40:06.649710+00:00",
   "article_count": 200,
   "source_health": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "url": "https://www.moneycontrol.com/rss/MCtopnews.xml",
-      "status": "ok",
-      "article_count": 18
+      "status": "empty",
+      "article_count": 0
     }
   ],
   "articles": [
@@ -1412,6 +1412,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
+      "description": "Axis Direct expects Indian markets to reach new highs in 2027, with benchmark gains remaining in single digits. Its nine stock picks span banking, consumer goods, aluminium, healthcare, life sciences, auto components and cement sectors. Pricol and Star Cement show the highest stated upside, at 54% and 40%, respectively, from current prices. Axis Direct cites growth, asset quality, capacity expansion and operating improvements among the factors supporting its recommendations.",
+      "publication_date": "Wed, 30 Dec 2026 10:40:26 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms",
+      "source": "rss"
+    },
+    {
       "title": "Investors seek new winners on D-Street as blue-chip bets unravel",
       "description": "Indian equities enter 2027 amid shifting investment trends, with pharmaceuticals, AI-linked hardware and stock exchanges emerging as top performers in 2026. Meanwhile, IT, infrastructure and Reliance Industries struggled. Investors will watch earnings recovery, foreign inflows, government spending and AI opportunities to determine market leadership in 2027.",
       "publication_date": "Wed, 30 Dec 2026 10:28:44 +0530",
@@ -1430,13 +1437,6 @@
       "description": "​Motilal Oswal lifted earnings estimates for four capital-market stocks as trading activity rebounded after Sebi’s closing-auction changes. The brokerage noted an 86% rise in average daily options-premium turnover, broadening potential earnings drivers. It maintained buy ratings on NSE, BSE, Groww and Angel One, setting targets of Rs 3,000, Rs 5,100, Rs 280 and Rs 460, respectively, while raising FY27 and FY28 estimates for select companies.",
       "publication_date": "Wed, 30 Dec 2026 09:08:48 +0530",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
-      "source": "rss"
-    },
-    {
-      "title": "HUDCO among 6 stocks showing RSI Trending Up",
-      "description": "Six Nifty500 stocks gained over 3% and featured in the RSI Trending Up scan on December 30, according to StockEdge data. The scan identifies stocks whose Relative Strength Index (RSI) crosses above 50 from below, signalling strengthening price momentum.",
-      "publication_date": "Wed, 30 Dec 2026 09:08:39 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/hudco-among-6-stocks-showing-rsi-trending-up/slideshow/137157556.cms",
       "source": "rss"
     }
   ]
