@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T10:04:19.959352+00:00",
+  "generated_at": "2026-12-30T10:32:17.490421+00:00",
   "article_count": 200,
   "source_health": [
     {
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(Iran%20OR%20Hormuz%20OR%20%22Middle%20East%22%20OR%20%22Red%20Sea%22%20OR%20oil%20OR%20shipping%20OR%20sanctions)%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "article_count": 0
+      "status": "ok",
+      "article_count": 100
     },
     {
       "url": "https://feeds.reuters.com/reuters/businessNews",
@@ -1412,6 +1412,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+      "description": "The rupee weakened Wednesday as a stronger dollar and state-run oil firms’ purchases added pressure. The RBI let refiners source most dollars in markets, reducing direct reserve sales but leaving recovery more exposed to demand. Despite a 2% quarterly gain, the currency remained on track for an annual loss near 4%. The dollar reached a 22-month high, while markets saw an 80% chance of a January Fed hike.",
+      "publication_date": "Wed, 30 Dec 2026 15:56:48 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
+      "source": "rss"
+    },
+    {
       "title": "Softer oil, US yields buoy India bonds ahead of New Year",
       "description": "Indian government bonds advanced on Wednesday as lower crude prices and falling US Treasury yields lifted year-end sentiment. The benchmark yield dropped 2.5 basis points to 7.2782 per cent in morning trade, retreating from a three-week high. However, government spending approval raised borrowing concerns, while traders anticipated Rs 320 billion in weekly Treasury bill supply as the RBI held a 14-day repo auction amid a liquidity deficit.",
       "publication_date": "Wed, 30 Dec 2026 14:30:08 +0530",
@@ -1430,13 +1437,6 @@
       "description": "China has issued 40 billion yuan in bonds for 2027 to support consumer-goods replacement, equipment upgrades and public projects. The plan includes initial funding for the trade-in programme and upgrade initiatives, with about 49 billion yuan set aside for roughly 2,500 elevator and public-service projects. Investment will also refurbish residential elevators and improve services in transport, education and healthcare.",
       "publication_date": "Wed, 30 Dec 2026 14:25:23 +0530",
       "link": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
-      "source": "rss"
-    },
-    {
-      "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-      "description": "South Korea’s Fair Trade Commission blocked Naver Financial’s planned acquisition of Dunamu, operator of Upbit, citing competition risks. Announced in late 2025 at 15.1 trillion won ($11.34 billion), the deal raised concerns about the firms’ combined influence in crypto, payments, and search. Officials also warned of possible control over won-based stablecoin services. Both companies said they would review the veto and consider ways to limit its business impact.",
-      "publication_date": "Wed, 30 Dec 2026 14:20:53 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
       "source": "rss"
     }
   ]
