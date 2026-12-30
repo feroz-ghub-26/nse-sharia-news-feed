@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T13:04:27.145698+00:00",
+  "generated_at": "2026-12-30T13:32:39.884144+00:00",
   "article_count": 200,
   "source_health": [
     {
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(Iran%20OR%20Hormuz%20OR%20%22Middle%20East%22%20OR%20%22Red%20Sea%22%20OR%20oil%20OR%20shipping%20OR%20sanctions)%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "article_count": 0
+      "status": "ok",
+      "article_count": 100
     },
     {
       "url": "https://feeds.reuters.com/reuters/businessNews",
@@ -1412,6 +1412,13 @@
       "source": "Reuters"
     },
     {
+      "title": "US Stock Market live: Nasdaq, S&P 500 futures edge higher as chip stocks recover; Fed minutes in focus",
+      "description": "",
+      "publication_date": "Wed, 30 Dec 2026 18:36:47 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
+      "source": "rss"
+    },
+    {
       "title": "India's 10-year bond posts best day in a week as oil retreats",
       "description": "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest in a week. Despite severe liquidity tightness and expectations of partial acceptance, the central bank accepted the full sale amounts. Treasury bill yields were 6.09%, 6.62% and 6.71%, while traders watched RBI liquidity moves and heavy upcoming issuance.",
       "publication_date": "Wed, 30 Dec 2026 17:58:01 +0530",
@@ -1430,13 +1437,6 @@
       "description": "Nine BSE 100 stocks, including Suzlon Energy, Ashok Leyland and Jio Financial Services, hit fresh 52-week lows on Wednesday. Several have declined up to 17% over the past month.",
       "publication_date": "Wed, 30 Dec 2026 16:48:16 +0530",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
-      "source": "rss"
-    },
-    {
-      "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
-      "description": "The rupee weakened Wednesday as a stronger dollar and state-run oil firms’ purchases added pressure. The RBI let refiners source most dollars in markets, reducing direct reserve sales but leaving recovery more exposed to demand. Despite a 2% quarterly gain, the currency remained on track for an annual loss near 4%. The dollar reached a 22-month high, while markets saw an 80% chance of a January Fed hike.",
-      "publication_date": "Wed, 30 Dec 2026 15:56:48 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
       "source": "rss"
     }
   ]
