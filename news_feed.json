@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:04:24.253678+00:00",
+  "generated_at": "2026-12-30T01:33:14.927678+00:00",
   "article_count": 200,
   "source_health": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "url": "https://www.moneycontrol.com/rss/MCtopnews.xml",
-      "status": "error",
-      "article_count": 0
+      "status": "ok",
+      "article_count": 18
     }
   ],
   "articles": [
@@ -1412,6 +1412,20 @@
       "source": "Reuters"
     },
     {
+      "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
+      "description": "Asian stocks fell after Wall Street’s losses, with possible US AI rules rattling technology investors. South Korea’s Kospi slipped, and Alphabet and chipmakers declined after a Google code-theft incident. Treasuries steadied following inflation concerns tied to strikes on Cuba. Markets await Federal Reserve minutes as traders anticipate rate increases next month and in April. Technology executives will also face congressional questions on AI safety amid cyberattacks and geopolitical tensions.",
+      "publication_date": "Wed, 30 Dec 2026 06:28:59 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
+      "source": "rss"
+    },
+    {
+      "title": "Equities end lower as AI worries, rising yields stir caution - Reuters",
+      "description": "Equities end lower as AI worries, rising yields stir caution &nbsp;&nbsp; Reuters",
+      "publication_date": "Wed, 30 Dec 2026 00:36:15 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+      "source": "Reuters"
+    },
+    {
       "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
       "description": "FAA eases Cuba airspace restrictions for US airlines after military strikes &nbsp;&nbsp; Reuters",
       "publication_date": "Wed, 30 Dec 2026 00:35:40 GMT",
@@ -1424,20 +1438,6 @@
       "publication_date": "Wed, 30 Dec 2026 00:22:04 GMT",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWNvbnF1b0dTR240T0RkMURyTHg0M2V5Y21NSGZ2eFBlQkFhVjJ0VzBaTk9jc2laMmR0dVpkWThXZWkzb3VVYXZIRDFnQURmSDk5Q2x4Ujc4V0Z4MXFCU0tXM1RNNVB0VGs3TTBadk53WXZTaU14ek9wY2hNODg1V3Nvc1IxbjV2c1BKdTVWNXA4eHVtUUZyZDFrSkp3TFJZdERkVnJXa3B3RUVJcTRB?oc=5",
       "source": "Reuters"
-    },
-    {
-      "title": "Next round of Ukraine talks depends on Middle East, other factors, Kremlin aide says - Reuters",
-      "description": "Next round of Ukraine talks depends on Middle East, other factors, Kremlin aide says &nbsp;&nbsp; Reuters",
-      "publication_date": "Wed, 28 Oct 2026 23:58:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWllOXNsUkJtZ0FVOEFHYVpETWxwTkZkRmFEamVYTWNveDR5MTZmLUtpMWJJMU9zTVNIX09VOS1IWmJwcjRnWW9UdlM1QjQ5Q0xDaEdYWmdxM3ctMXJPZHJFWEVfeDN5UGJ4QUFYeXBadEZsZWJxbHFXWUJVSHVsYmVYZWtnSGplWndXWTM3U1BTOUxEZmk1MDVfRlZleDdlYl9rblBVcEEyQWxhYTRlUFE2RzdEcHVxaHc?oc=5",
-      "source": "Reuters"
-    },
-    {
-      "title": "As Waymo expands overseas, it remains a niche cash-burning business",
-      "description": "Alphabet's Other Bets segment, which includes Waymo, accounted for 0.3% of total revenue in the quarter.",
-      "publication_date": "Wed, 28 Oct 2026 23:53:58 GMT",
-      "link": "https://www.cnbc.com/2026/10/28/as-waymo-expands-overseas-it-remains-a-niche-cash-burning-business.html",
-      "source": "rss"
     }
   ]
 }
