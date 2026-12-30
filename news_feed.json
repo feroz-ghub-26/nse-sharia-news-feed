@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:04:18.151569+00:00",
+  "generated_at": "2026-12-30T18:33:27.938578+00:00",
   "article_count": 200,
   "source_health": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "url": "https://www.moneycontrol.com/rss/MCtopnews.xml",
-      "status": "ok",
-      "article_count": 18
+      "status": "error",
+      "article_count": 0
     }
   ],
   "articles": [
@@ -1426,17 +1426,17 @@
       "source": "rss"
     },
     {
-      "title": "India's 10-year bond posts best day in a week as oil retreats",
-      "description": "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest in a week. Despite severe liquidity tightness and expectations of partial acceptance, the central bank accepted the full sale amounts. Treasury bill yields were 6.09%, 6.62% and 6.71%, while traders watched RBI liquidity moves and heavy upcoming issuance.",
-      "publication_date": "Wed, 30 Dec 2026 17:58:01 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "description": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "publication_date": "Wed, 30 Dec 2026 18:32:33 GMT",
+      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
       "source": "rss"
     },
     {
-      "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
-      "description": "Japan’s SMBC is set to become Yes Bank’s promoter through a Rs 69,928 crore deal, raising its stake to 62% and reshaping the lender’s ownership, capital base and management control.",
-      "publication_date": "Wed, 30 Dec 2026 17:49:09 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "publication_date": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
       "source": "rss"
     }
   ]
