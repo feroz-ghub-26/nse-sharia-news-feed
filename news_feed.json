@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T03:33:46.304935+00:00",
+  "generated_at": "2026-12-30T04:04:50.819627+00:00",
   "article_count": 200,
   "source_health": [
     {
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(Iran%20OR%20Hormuz%20OR%20%22Middle%20East%22%20OR%20%22Red%20Sea%22%20OR%20oil%20OR%20shipping%20OR%20sanctions)%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "article_count": 0
+      "status": "ok",
+      "article_count": 100
     },
     {
       "url": "https://feeds.reuters.com/reuters/businessNews",
@@ -1412,31 +1412,31 @@
       "source": "Reuters"
     },
     {
-      "title": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
-      "description": "Seven Nifty200 stocks closed below their 200-day moving averages (DMA) on December 29, according to StockEdge technical scan data. Trading below the 200 DMA is generally considered a negative signal, indicating weakness in a stock's long-term trend.",
-      "publication_date": "Wed, 30 Dec 2026 08:37:13 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/137157033.cms",
+      "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
+      "description": "Five Nifty500 stocks closed more than 2% below their VWAP on December 29, according to StockEdge's technical scan, a sign of selling pressure into the close.",
+      "publication_date": "Wed, 30 Dec 2026 09:17:31 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
       "source": "rss"
     },
     {
-      "title": "Dollar perched near 22-month high ahead of Fed minutes",
-      "description": "The dollar hovered near a 22-month high as traders awaited Fed minutes and anticipated rate hikes. The euro fell 9.5%, while the dollar index stayed on track for a 9% annual gain. Treasury yields rose as investors priced in January increases and more tightening next year. The yen neared a five-month low, renewing intervention concerns; Australian and New Zealand dollars weakened, while China's offshore yuan hit a three-week high.",
-      "publication_date": "Wed, 30 Dec 2026 07:39:55 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+      "title": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
+      "description": "​Motilal Oswal lifted earnings estimates for four capital-market stocks as trading activity rebounded after Sebi’s closing-auction changes. The brokerage noted an 86% rise in average daily options-premium turnover, broadening potential earnings drivers. It maintained buy ratings on NSE, BSE, Groww and Angel One, setting targets of Rs 3,000, Rs 5,100, Rs 280 and Rs 460, respectively, while raising FY27 and FY28 estimates for select companies.",
+      "publication_date": "Wed, 30 Dec 2026 09:08:48 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
       "source": "rss"
     },
     {
-      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-      "description": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent dropped 0.84% to $88.62 per barrel, while West Texas Intermediate slid 0.60% to $78.46. Meanwhile, Houthi claims of attacks on Saudi energy sites and shipping concerns near Cuba kept regional risks in focus.",
-      "publication_date": "Wed, 30 Dec 2026 07:38:06 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+      "title": "HUDCO among 6 stocks showing RSI Trending Up",
+      "description": "Six Nifty500 stocks gained over 3% and featured in the RSI Trending Up scan on December 30, according to StockEdge data. The scan identifies stocks whose Relative Strength Index (RSI) crosses above 50 from below, signalling strengthening price momentum.",
+      "publication_date": "Wed, 30 Dec 2026 09:08:39 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/hudco-among-6-stocks-showing-rsi-trending-up/slideshow/137157556.cms",
       "source": "rss"
     },
     {
-      "title": "Gold holds steady as markets await Fed minutes for rate clues",
-      "description": "Gold prices steadied in Asian trading after falling more than 1%, as investors awaited Federal Reserve meeting minutes. Spot bullion was nearly unchanged, while February US futures slipped and gold remained headed for another monthly decline. Prices were down over 17% this year and more than 36% below January’s record. Traders expected a January rate increase, which pressured non-yielding bullion; silver held steady, platinum was flat and palladium fell.",
-      "publication_date": "Wed, 30 Dec 2026 07:33:06 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
+      "title": "ET Markets Poll: How high can Nifty go in 2027? Here's what 16 experts expect",
+      "description": "Survey expectations for 2027 are broadly positive: Nine of 16 participants predict Nifty50 returns of 10–15%, while others see gains above 15% or between 5% and 10%. Ten expect large-cap stocks to outperform, though six disagree or are unsure. Domestic equities dominate preferences with 14 votes; gold and global equities receive one each. Financial institutions lead sector choices, followed by energy, industrials, capital goods and IT.",
+      "publication_date": "Wed, 30 Dec 2026 08:47:05 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms",
       "source": "rss"
     }
   ]
