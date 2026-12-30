@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T12:35:16.800070+00:00",
+  "generated_at": "2026-12-30T13:04:27.145698+00:00",
   "article_count": 200,
   "source_health": [
     {
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(Iran%20OR%20Hormuz%20OR%20%22Middle%20East%22%20OR%20%22Red%20Sea%22%20OR%20oil%20OR%20shipping%20OR%20sanctions)%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "article_count": 100
+      "status": "error",
+      "article_count": 0
     },
     {
       "url": "https://feeds.reuters.com/reuters/businessNews",
@@ -1412,6 +1412,20 @@
       "source": "Reuters"
     },
     {
+      "title": "India's 10-year bond posts best day in a week as oil retreats",
+      "description": "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest in a week. Despite severe liquidity tightness and expectations of partial acceptance, the central bank accepted the full sale amounts. Treasury bill yields were 6.09%, 6.62% and 6.71%, while traders watched RBI liquidity moves and heavy upcoming issuance.",
+      "publication_date": "Wed, 30 Dec 2026 17:58:01 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+      "source": "rss"
+    },
+    {
+      "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
+      "description": "Japan’s SMBC is set to become Yes Bank’s promoter through a Rs 69,928 crore deal, raising its stake to 62% and reshaping the lender’s ownership, capital base and management control.",
+      "publication_date": "Wed, 30 Dec 2026 17:49:09 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+      "source": "rss"
+    },
+    {
       "title": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
       "description": "Nine BSE 100 stocks, including Suzlon Energy, Ashok Leyland and Jio Financial Services, hit fresh 52-week lows on Wednesday. Several have declined up to 17% over the past month.",
       "publication_date": "Wed, 30 Dec 2026 16:48:16 +0530",
@@ -1423,20 +1437,6 @@
       "description": "The rupee weakened Wednesday as a stronger dollar and state-run oil firms’ purchases added pressure. The RBI let refiners source most dollars in markets, reducing direct reserve sales but leaving recovery more exposed to demand. Despite a 2% quarterly gain, the currency remained on track for an annual loss near 4%. The dollar reached a 22-month high, while markets saw an 80% chance of a January Fed hike.",
       "publication_date": "Wed, 30 Dec 2026 15:56:48 +0530",
       "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
-      "source": "rss"
-    },
-    {
-      "title": "Softer oil, US yields buoy India bonds ahead of New Year",
-      "description": "Indian government bonds advanced on Wednesday as lower crude prices and falling US Treasury yields lifted year-end sentiment. The benchmark yield dropped 2.5 basis points to 7.2782 per cent in morning trade, retreating from a three-week high. However, government spending approval raised borrowing concerns, while traders anticipated Rs 320 billion in weekly Treasury bill supply as the RBI held a 14-day repo auction amid a liquidity deficit.",
-      "publication_date": "Wed, 30 Dec 2026 14:30:08 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
-      "source": "rss"
-    },
-    {
-      "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
-      "description": "The rupee slipped two paise to 93.65 against the US dollar in Wednesday’s morning trade. Rising tensions in the Middle East and Cuba weighed on sentiment, though equity gains and foreign inflows cushioned losses. The dollar index climbed to 106.8 on safe-haven demand, Fed tightening expectations and higher Treasury yields. Brent crude traded at USD 88.48, while Sensex and Nifty advanced. FIIs were net buyers of Rs 4,731.02 crore Tuesday.",
-      "publication_date": "Wed, 30 Dec 2026 14:26:10 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms",
       "source": "rss"
     }
   ]
