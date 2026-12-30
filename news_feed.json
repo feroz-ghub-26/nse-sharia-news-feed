@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T03:04:31.136189+00:00",
+  "generated_at": "2026-12-30T03:33:46.304935+00:00",
   "article_count": 200,
   "source_health": [
     {
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(Iran%20OR%20Hormuz%20OR%20%22Middle%20East%22%20OR%20%22Red%20Sea%22%20OR%20oil%20OR%20shipping%20OR%20sanctions)%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "article_count": 100
+      "status": "error",
+      "article_count": 0
     },
     {
       "url": "https://feeds.reuters.com/reuters/businessNews",
@@ -1412,6 +1412,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+      "description": "Seven Nifty200 stocks closed below their 200-day moving averages (DMA) on December 29, according to StockEdge technical scan data. Trading below the 200 DMA is generally considered a negative signal, indicating weakness in a stock's long-term trend.",
+      "publication_date": "Wed, 30 Dec 2026 08:37:13 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/137157033.cms",
+      "source": "rss"
+    },
+    {
       "title": "Dollar perched near 22-month high ahead of Fed minutes",
       "description": "The dollar hovered near a 22-month high as traders awaited Fed minutes and anticipated rate hikes. The euro fell 9.5%, while the dollar index stayed on track for a 9% annual gain. Treasury yields rose as investors priced in January increases and more tightening next year. The yen neared a five-month low, renewing intervention concerns; Australian and New Zealand dollars weakened, while China's offshore yuan hit a three-week high.",
       "publication_date": "Wed, 30 Dec 2026 07:39:55 +0530",
@@ -1430,13 +1437,6 @@
       "description": "Gold prices steadied in Asian trading after falling more than 1%, as investors awaited Federal Reserve meeting minutes. Spot bullion was nearly unchanged, while February US futures slipped and gold remained headed for another monthly decline. Prices were down over 17% this year and more than 36% below January’s record. Traders expected a January rate increase, which pressured non-yielding bullion; silver held steady, platinum was flat and palladium fell.",
       "publication_date": "Wed, 30 Dec 2026 07:33:06 +0530",
       "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
-      "source": "rss"
-    },
-    {
-      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade lower",
-      "description": "",
-      "publication_date": "Wed, 30 Dec 2026 07:03:58 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
       "source": "rss"
     }
   ]
