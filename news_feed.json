@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:32:19.435387+00:00",
+  "generated_at": "2026-12-30T16:04:24.250360+00:00",
   "article_count": 200,
   "source_health": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "url": "https://www.moneycontrol.com/rss/MCtopnews.xml",
-      "status": "empty",
-      "article_count": 0
+      "status": "ok",
+      "article_count": 18
     }
   ],
   "articles": [
@@ -1412,7 +1412,14 @@
       "source": "Reuters"
     },
     {
-      "title": "US Stock Market live: S&P 500, Nasdaq rise at open as AI stocks rebound ahead of Fed minutes",
+      "title": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard",
+      "description": "Adani Ports topped Nifty 50 stocks with a 24.9% gain in 2026, while ITC, TCS, Reliance Industries and Maruti Suzuki featured among the biggest losers.",
+      "publication_date": "Wed, 30 Dec 2026 20:43:20 +0530",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
+      "source": "rss"
+    },
+    {
+      "title": "US Stock Market live: S&P 500, Nasdaq rise as AI stocks rebound ahead of Fed minutes",
       "description": "",
       "publication_date": "Wed, 30 Dec 2026 18:36:47 +0530",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
@@ -1430,13 +1437,6 @@
       "description": "Japan’s SMBC is set to become Yes Bank’s promoter through a Rs 69,928 crore deal, raising its stake to 62% and reshaping the lender’s ownership, capital base and management control.",
       "publication_date": "Wed, 30 Dec 2026 17:49:09 +0530",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
-      "source": "rss"
-    },
-    {
-      "title": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
-      "description": "Nine BSE 100 stocks, including Suzlon Energy, Ashok Leyland and Jio Financial Services, hit fresh 52-week lows on Wednesday. Several have declined up to 17% over the past month.",
-      "publication_date": "Wed, 30 Dec 2026 16:48:16 +0530",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
       "source": "rss"
     }
   ]
