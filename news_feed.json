@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:33:08.412666+00:00",
+  "generated_at": "2026-12-31T02:05:46.829193+00:00",
   "article_count": 200,
   "source_health": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "url": "https://www.moneycontrol.com/rss/MCtopnews.xml",
-      "status": "empty",
-      "article_count": 0
+      "status": "ok",
+      "article_count": 1
     }
   ],
   "articles": [
@@ -1419,6 +1419,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target - Reuters",
+      "description": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target &nbsp;&nbsp; Reuters",
+      "publication_date": "Wed, 30 Dec 2026 23:32:56 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+      "source": "Reuters"
+    },
+    {
       "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
       "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
       "publication_date": "Wed, 30 Dec 2026 23:13:14 GMT",
@@ -1431,13 +1438,6 @@
       "publication_date": "Wed, 30 Dec 2026 22:23:13 GMT",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
       "source": "Reuters"
-    },
-    {
-      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "description": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
-      "publication_date": "Wed, 30 Dec 2026 22:21:39 GMT",
-      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "source": "rss"
     }
   ]
 }
