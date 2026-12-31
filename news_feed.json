@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:04:10.945608+00:00",
+  "generated_at": "2026-12-31T01:33:08.412666+00:00",
   "article_count": 200,
   "source_health": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "url": "https://www.moneycontrol.com/rss/MCtopnews.xml",
-      "status": "error",
+      "status": "empty",
       "article_count": 0
     }
   ],
@@ -1412,6 +1412,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Some cargo, charter flights return to Havana after US military strikes - Reuters",
+      "description": "Some cargo, charter flights return to Havana after US military strikes &nbsp;&nbsp; Reuters",
+      "publication_date": "Wed, 30 Dec 2026 23:57:08 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
+      "source": "Reuters"
+    },
+    {
       "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
       "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
       "publication_date": "Wed, 30 Dec 2026 23:13:14 GMT",
@@ -1431,13 +1438,6 @@
       "publication_date": "Wed, 30 Dec 2026 22:21:39 GMT",
       "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
       "source": "rss"
-    },
-    {
-      "title": "Ukrainian prisoner of war proposes to girlfriend on camera after release - Reuters",
-      "description": "Ukrainian prisoner of war proposes to girlfriend on camera after release &nbsp;&nbsp; Reuters",
-      "publication_date": "Wed, 30 Dec 2026 22:10:04 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjFndF9DcGZpNXBVNk9tRFF4cE1zaUM4VXVHVnJ2dmUzTDExOWdhcFBrbElxYnZmQ3ZjRG5jWnRWV1J2ci11NFlZQWl3aEp2SlRRXy1lT3gxQkM0RlZnUjE2a280ZF94dU9yVHhZMUt1THdIdG90Q0ZUS2RCQ0NOZmV6T1NNTkJQeV9NaDJwQjRidXRnanRJWkdZTzBJYjVvUFY0Qi1WV1I?oc=5",
-      "source": "Reuters"
     }
   ]
 }
